@@ -1,0 +1,79 @@
+body {  
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.avatar{
+    height: 210px;
+    width: 210px;
+    margin-bottom: 40px;
+    border-radius: 50%;
+    box-shadow: 10px 10px 0 0 black;
+}
+
+.about{
+    font-size: 18px;
+    font-weight: 300;
+    color: gray;
+    margin-bottom: 24px;
+}
+.button {
+    background: black;
+    color: white;
+    padding: 12px 24px;
+    text-decoration-line: none;
+}
+.contact{
+    margin-bottom: 48px;
+}
+.contact-icon{
+    margin-right: 12px;
+    width: 16px;
+
+}
+.contact-item{
+    margin-bottom: 3px;
+}
+.content{
+    max-width: 500px;
+}
+.container{
+    background-image: linear-gradient(to right, rgba(255,255,255, 1), rgba(255,255,255,0.7)),
+    url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2069') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom right;
+    min-height: 100vh ;
+    padding: 80px ;
+}
+@media screen and (max-width: 768px){
+    .container {
+        padding: 10px;
+    }
+}
+
+.name{
+    font-size: 48px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+@media screen and (max-width: 768px){
+    .name {
+        font-size: 8px;
+    }
+}
+
+.job{
+    font-size: 16px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+
+
+
+
+
+
+
+
